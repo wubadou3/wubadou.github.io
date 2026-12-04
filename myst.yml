@@ -14,6 +14,8 @@ project:
     - file: lecture_16_example.ipynb
     - file: project_1/project1_code.ipynb
       title: Project 1 - Taiwanese Bankruptcy
+    - file: project_2/project2_code.ipynb
+      title: Project 2 - Dog Surrenders and Unemployment
     
 site:
   # Keep the Book Theme release compatible with this Jupyter Book build.
